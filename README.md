@@ -62,6 +62,7 @@ The full outcomes, blind hit rates, method and Trips row are in the [one-page ma
 ```
 node sim/selftest.mjs
 node sim/run.mjs --policy sampled --rounds 10000000 --seed 20261203
+node sim/run.mjs --policy river --rounds 10000000 --seed 20261203
 node sim/run.mjs --policy random --rounds 10000000 --seed 20261203
 node sim/run.mjs --policy raise4 --rounds 1000000 --seed 20261203
 ```
