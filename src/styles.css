@@ -465,18 +465,16 @@ button:focus-visible {
   transform: rotateY(180deg);
 }
 
-@media (min-width: 900px) {
-  .casino-felt .pcard-face {
-    box-shadow: 0 0 0 .5px #0005, 0 1px 1px #030b08ab, 1px 2px 3px #02080554;
-  }
-  .casino-felt .pcard-face::after {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    box-shadow: inset 0 1px 0 #fff3;
-    pointer-events: none;
-  }
+.casino-felt .pcard-face {
+  box-shadow: 0 0 0 .5px #0005, 0 1px 1px #030b08ab, 1px 2px 3px #02080554;
+}
+.casino-felt .pcard-face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 1px 0 #fff3;
+  pointer-events: none;
 }
 
 .pcard img {

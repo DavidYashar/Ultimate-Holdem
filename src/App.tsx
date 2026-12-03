@@ -630,7 +630,7 @@ function Table({
               {round.phase === 'preflop' ? (
                 <>
                   <button type="button" className="primary" onClick={() => handleRaise(4)} disabled={busy}>
-                    Raise 4× ({chips(ante * 4)})
+                    Raise 4×
                   </button>
                   <button type="button" className="ghost" onClick={handleCheck} disabled={busy}>
                     Check
@@ -640,7 +640,7 @@ function Table({
               {round.phase === 'flop' ? (
                 <>
                   <button type="button" className="primary" onClick={() => handleRaise(2)} disabled={busy}>
-                    Raise 2× ({chips(ante * 2)})
+                    Raise 2×
                   </button>
                   <button type="button" className="ghost" onClick={handleCheck} disabled={busy}>
                     Check
@@ -650,7 +650,7 @@ function Table({
               {round.phase === 'river' ? (
                 <>
                   <button type="button" className="primary" onClick={() => handleRaise(1)} disabled={busy}>
-                    Raise 1× ({chips(ante)})
+                    Raise 1×
                   </button>
                   <button type="button" className="danger" onClick={handleFold} disabled={busy}>
                     Fold
