@@ -53,7 +53,7 @@ The main game, measured over 10,000,000 seeded rounds with seed 20261203 and the
 - The published optimum is ante -0.166, blind -0.315, play +0.459, total -0.022. The measured strategy is 0.39 points of the ante below it.
 - The skill gap between perfect and random play is 52.38 points. Random play returns 45.432%; the relative skill factor is 53.6% of the perfect return, and random play loses 54.6% of the ante.
 
-The full outcomes, blind hit rates, method and Trips row are in the [one-page math sheet (PDF)](sheet/ultimate-holdem-math-sheet.pdf), version 1.1.
+The full outcomes, blind hit rates, method and Trips row are in the [one-page math sheet (PDF)](sheet/ultimate-holdem-math-sheet.pdf), version 1.2.
 
 ![The math sheet](sheet/preview.png)
 

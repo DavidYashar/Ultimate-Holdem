@@ -10,7 +10,7 @@
     margin: 0;
     font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     color: #1c1a17;
-    font-size: 8.4pt;
+    font-size: 8.2pt;
     line-height: 1.33;
   }
   .page {
@@ -34,7 +34,7 @@
   }
   .rule { height: 2px; background: #b08a4f; margin: 9px 0 10px; }
   h2 {
-    margin: 9px 0 3px;
+    margin: 7px 0 3px;
     font-size: 8.4pt;
     letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -46,7 +46,7 @@
   table { width: 100%; border-collapse: collapse; margin-top: 3px; }
   th, td {
     text-align: left;
-    padding: 2.5px 5px;
+    padding: 2.4px 5px;
     border-bottom: 1px solid #ddd3c0;
     font-variant-numeric: tabular-nums;
   }
@@ -69,7 +69,7 @@
     font-size: 8.8pt;
   }
   footer {
-    margin-top: 8px;
+    margin-top: 7px;
     padding-top: 5px;
     border-top: 1px solid #d8c9ac;
     font-size: 7.4pt;
@@ -95,8 +95,8 @@
     <ul>
       <li><strong>Ante and blind</strong> post equal, before any card.</li>
       <li>Player and dealer receive two cards each; five community cards follow.</li>
-      <li>The player raises <strong>4&times;</strong> preflop, <strong>2&times;</strong> on the flop, <strong>1&times;</strong> on the river, or folds.</li>
-      <li>The dealer must <strong>qualify with a pair or better</strong>. A non-qualifying dealer pushes the ante only.</li>
+      <li>The player raises <strong>4&times;</strong> preflop and <strong>2&times;</strong> on the flop, then raises <strong>1&times;</strong> or folds on the river.</li>
+      <li>The dealer must <strong>qualify with a pair or better</strong>. A non-qualifying dealer pushes the ante; the play and blind still settle.</li>
     </ul>
   </div>
   <div class="col">
@@ -104,7 +104,7 @@
       <li>Best five-card hand wins. Equal hands push all three bets.</li>
       <li>Bets are in units of the ante.</li>
       <li>Decisions are graded by expected value, which is the skill.</li>
-      <li>Max exposure: six antes. Max win 505&times;. Trips adds one ante.</li>
+      <li>Max exposure: six antes. Max main win 505&times;. Trips adds one ante and up to 50&times;.</li>
     </ul>
   </div>
 </div>
@@ -112,10 +112,10 @@
 <h2>Paytable</h2>
 <table>
   <tr><th>Bet</th><th>Pays</th><th>Conditions</th></tr>
-  <tr><td>Ante</td><td>1 to 1</td><td>Player wins and the dealer qualifies. Pushes when the dealer does not qualify.</td></tr>
-  <tr><td>Play</td><td>1 to 1</td><td>Player wins. Loses to the dealer regardless of the dealer's qualification.</td></tr>
-  <tr><td>Blind</td><td>see table</td><td>Player wins with a straight or better. Pushes below a straight.</td></tr>
-  <tr><td>Trips (optional)</td><td>3:1 to 50:1</td><td>One ante. Pays on the player's own seven cards: trips 3:1, straight 4:1, flush 7:1, full house 8:1, four of a kind 30:1, straight flush 40:1, royal flush 50:1. Below trips loses. Return 96.502%, hit 15.27%.</td></tr>
+  <tr><td>Ante</td><td>1 to 1</td><td>Wins when the player wins and the dealer qualifies; pushes when the dealer does not qualify or the hands tie; loses when the player loses and the dealer qualifies; folds lose the ante.</td></tr>
+  <tr><td>Play</td><td>1 to 1</td><td>Wins when the player wins; pushes on a tie or when no play bet is placed; loses when the player loses, whatever the dealer's qualification.</td></tr>
+  <tr><td>Blind</td><td>see table</td><td>Wins when the player wins with a straight or better; pushes below a straight or on a tie; loses when the player loses; folds lose the blind.</td></tr>
+  <tr><td>Trips (optional)</td><td>3:1 to 50:1</td><td>One ante. Pays on the player's own seven cards and stays live on a fold: trips 3:1, straight 4:1, flush 7:1, full house 8:1, four of a kind 30:1, straight flush 40:1, royal flush 50:1. Below trips loses. Return 96.502%, hit 15.27%.</td></tr>
 </table>
 <table style="margin-top:5px">
   <tr><th>Blind hand</th><th class="num">Straight</th><th class="num">Flush</th><th class="num">Full house</th><th class="num">Four of a kind</th><th class="num">Straight flush</th><th class="num">Royal flush</th></tr>
@@ -133,17 +133,17 @@
       <tr><td>Blind</td><td class="num">8.74%</td><td class="num">40.56%</td><td class="num">50.69%</td><td class="num">&minus;0.3209</td></tr>
       <tr><td><strong>Total</strong></td><td class="num"></td><td class="num"></td><td class="num"></td><td class="num"><strong>&minus;0.0257</strong></td></tr>
     </table>
-    <p class="note">Probabilities over all rounds, folds included. Contribution is in units of the ante. Play push means no play bet placed.</p>
+    <p class="note">Probabilities over all rounds, folds included. Contribution is in units of the ante. Play push means a tie, or a fold with no play bet placed.</p>
   </div>
   <div class="col">
     <table>
       <tr><th>Table fact</th><th class="num">Value</th></tr>
-      <tr><td>Dealer qualifies with a pair or better</td><td class="num">66.54%</td></tr>
-      <tr><td>Player wins the hand</td><td class="num">47.09%</td></tr>
-      <tr><td>Dealer wins the hand</td><td class="num">31.51%</td></tr>
-      <tr><td>Push</td><td class="num">2.22%</td></tr>
-      <tr><td>Fold at the river</td><td class="num">19.18%</td></tr>
-      <tr><td>Hit frequency, net positive</td><td class="num">47.09%</td></tr>
+      <tr><td>Dealer qualifies at showdown</td><td class="num">82.33%</td></tr>
+      <tr><td>Player wins, all rounds</td><td class="num">47.09%</td></tr>
+      <tr><td>Dealer wins, all rounds</td><td class="num">31.51%</td></tr>
+      <tr><td>Push, all rounds</td><td class="num">2.22%</td></tr>
+      <tr><td>Fold at the river, all rounds</td><td class="num">19.18%</td></tr>
+      <tr><td>Hit frequency, all rounds (net positive)</td><td class="num">47.09%</td></tr>
     </table>
     <p class="note">Published optimum for the same rules: ante &minus;0.166, blind &minus;0.315, play +0.459, total &minus;0.022. Our measured strategy returns 0.39 points of the ante below that optimum.</p>
   </div>
@@ -153,7 +153,7 @@
   <strong>Theoretical return to player: 97.427% of the ante</strong> for the measured strategy, 97.815% at perfect play.
   Element of risk: <strong>0.619%</strong> of the total wagered (mean wager 4.158 antes).
   Volatility: high, standard deviation <strong>4.871 antes</strong> per round. Hit frequency <strong>47.09%</strong>.
-  Maximum win <strong>505&times; the ante</strong>.
+  Maximum win on the main bets <strong>505&times; the ante</strong>.
 </div>
 
 <h2>Skill</h2>
@@ -183,7 +183,7 @@
 <p class="note" style="margin-top:4px">Generator: mulberry32 seeded from the seed above; one fresh shuffle per round; the same seed and policy reproduce the same figures. Rule set 1.0: single deck, ante and blind equal, dealer qualifies with a pair or better, blind pays on a straight or better, ties push. The 3&times; preflop raise, legal but dominated, is not part of this rule set. The optional Trips side bet is priced in the Paytable above; its return is separate from the main figures. Rules confirmed against the standard published game (Nevada and California gaming regulations, Wikipedia); the optimal return is the published figure of Wizard of Odds and Discount Gambling, and our flop decision is a sampled expectation rather than the published card.</p>
 
 <footer>
-  <span>Ultimate Hold'em math sheet, version 1.1, 3 December 2026</span>
+  <span>Ultimate Hold'em math sheet, version 1.2, 3 December 2026</span>
   <span>Seed 20261203 &middot; 10,000,000 rounds &middot; reproducible</span>
 </footer>
 
