@@ -618,10 +618,16 @@ function Table({
             </div>
           ) : settled ? (
             <div className="actions">
-              <button type="button" className="primary" onClick={onNext} ref={newRoundRef}>
+              <button
+                type="button"
+                className="primary"
+                onClick={onNext}
+                disabled={!showResult}
+                ref={newRoundRef}
+              >
                 New round
               </button>
-              <button type="button" className="ghost" onClick={onReset}>
+              <button type="button" className="ghost" onClick={onReset} disabled={!showResult}>
                 Reset chips
               </button>
             </div>

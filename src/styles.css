@@ -267,6 +267,14 @@ img {
   border-color: var(--bone);
 }
 
+.ghost:disabled,
+.ghost:disabled:hover {
+  opacity: 0.5;
+  color: var(--bone-dim);
+  border-color: var(--line-bone);
+  cursor: not-allowed;
+}
+
 .ghost.small {
   white-space: nowrap;
   min-height: 40px;
