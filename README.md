@@ -25,7 +25,7 @@ npm run preview
 The app is a static Vite build, so a Render static site is enough. There is no server, database, API, or environment variable.
 
 - Runtime: static
-- Build command: `npm ci && npm run build`
+- Build command: `npm ci --include=dev && npm run build`
 - Publish directory: `dist`
 - Node version: 22, from `.node-version`
 
